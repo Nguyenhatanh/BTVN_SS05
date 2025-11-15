@@ -1,0 +1,16 @@
+CREATE DATABASE Quanlythuvien;
+USE Quanlythuvien;
+
+CREATE TABLE TacGia(
+Matacgia INT PRIMARY KEY,
+Tentacgia VARCHAR(100) NOT NULL,
+Quoctich VARCHAR (50)
+);
+
+CREATE TABLE Docgia(
+Madocgia INT PRIMARY KEY,
+Tendocgia VARCHAR(100) NOT NULL,
+Diachi VARCHAR(255),
+SDT VARCHAR(15) UNIQUE
+);
+
